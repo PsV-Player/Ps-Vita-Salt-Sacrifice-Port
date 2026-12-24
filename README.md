@@ -699,3 +699,7 @@ All rights to Salt and Sacrifice, its artwork, characters, music and original ga
 ---
 
 **Thank you for supporting the PS Vita homebrew community and helping keep the Vita alive!**
+
+## AI disclosure
+
+This port was made with the help of AI coding assistants. They wrote much of the port's code and helped with debugging and performance. I directed the project and tested it on a real PS Vita.
