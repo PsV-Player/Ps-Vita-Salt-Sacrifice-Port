@@ -539,100 +539,96 @@ Remove personal information before sharing logs.
 </details>
 ---
 # How it works
+
 Salt and Sacrifice is a .NET game built using MonoGame.
+
 The app you install contains no game code, art or sound. It checks your game files, loads the game code from them and starts it.
+
 The Windows tool makes those files from your own copy:
-1. 
-It reads the game's code from your Steam copy and applies the Vita changes.
-2. 
-It turns that code into C++ with dn2cpp and compiles it for the Vita's ARM processor.
-3. 
-It converts the graphics and sound into formats suitable for the Vita.
+
+1. It reads the game's code from your Steam copy and applies the Vita changes.
+2. It turns that code into C++ with dn2cpp and compiles it for the Vita's ARM processor.
+3. It converts the graphics and sound into formats suitable for the Vita.
+
 On the Vita, the game uses a modified MonoGame, vitaGL for graphics and OpenAL Soft for sound.
+
 ---
+
 # Development roadmap
+
 The following improvements are being investigated for future updates.
-- 
-[x] Reach close to 60 FPS in normal play
-- 
-[ ] Improve performance during large battles
-- 
-[ ] Reduce frame drops during multiple mage encounters
-- 
-[ ] Shorten the pause after choosing a character
-- 
-[ ] Reduce saving and loading delays
-- 
-[ ] Improve frame-time consistency
-- 
-[ ] Improve memory management during portal transitions
-- 
-[ ] Restore additional graphical effects
-- 
-[ ] Improve touchscreen menu support
-- 
-[ ] Expand control customization
-- 
-[ ] Improve overall stability
-- 
-[ ] Investigate additional multiplayer possibilities
+
+- [x] Reach close to 60 FPS in normal play
+- [ ] Improve performance during large battles
+- [ ] Reduce frame drops during multiple mage encounters
+- [ ] Shorten the pause after choosing a character
+- [ ] Reduce saving and loading delays
+- [ ] Improve frame-time consistency
+- [ ] Improve memory management during portal transitions
+- [ ] Restore additional graphical effects
+- [ ] Improve touchscreen menu support
+- [ ] Expand control customization
+- [ ] Improve overall stability
+- [ ] Investigate additional multiplayer possibilities
+
 These are development goals and are subject to change.
+
 ---
+
 # Bug reports and feedback
+
 Feedback from the Vita community is welcome and helps guide future updates.
+
 When reporting an issue, please include:
-- 
-PS Vita model
-- 
-Firmware version
-- 
-Port release version
-- 
-Selected FPS cap
-- 
-Graphics settings
-- 
-Location in the game
-- 
-Steps required to reproduce the issue
-- 
-Relevant error messages
-- 
-Screenshots or performance information, if available
+
+- PS Vita model
+- Firmware version
+- Port release version
+- Selected FPS cap
+- Graphics settings
+- Location in the game
+- Steps required to reproduce the issue
+- Relevant error messages
+- Screenshots or performance information, if available
+
 Please do not upload copyrighted game files, generated game data or personal save files to public issues.
+
 Suggestions for additional features, control layouts and performance improvements are welcome.
+
 ---
+
 # Credits
+
 Special thanks to the developers and contributors behind the tools and libraries that make this project possible.
-- 
-**Ska Studios** — Original game development
-- 
-**[VitaSDK](https://github.com/vitasdk)** — PS Vita development toolchain
-- 
-**[vitaGL](https://github.com/Rinnegatamante/vitaGL)** — OpenGL implementation for PS Vita
-- 
-**vitaShaRK** — Runtime shader compilation support
-- 
-**[MonoGame](https://github.com/MonoGame/MonoGame)** — Game framework
-- 
-**[dn2cpp](https://github.com/takuma-komatsu/dn2cpp)** — C# to C++ compiler and runtime
-- 
-**[Radical](https://github.com/xob0t/radical)** by **xob0t** — Vita support for dn2cpp. Special thanks to xob0t, whose work helped make this port run so much faster!
-- 
-**[Zig](https://ziglang.org)** — C++ compiler used by the PC tool
-- 
-**[OpenAL Soft](https://github.com/kcat/openal-soft)** — Audio playback
-- 
-**[psp2-tooling](https://github.com/Grarak/psp2-tooling)** — Vita development and debugging tools
-- 
-**The PS Vita homebrew community** — Testing, feedback, suggestions and continued support
+
+- **Ska Studios** — Original game development
+- **[VitaSDK](https://github.com/vitasdk)** — PS Vita development toolchain
+- **[vitaGL](https://github.com/Rinnegatamante/vitaGL)** — OpenGL implementation for PS Vita
+- **vitaShaRK** — Runtime shader compilation support
+- **[MonoGame](https://github.com/MonoGame/MonoGame)** — Game framework
+- **[dn2cpp](https://github.com/takuma-komatsu/dn2cpp)** — C# to C++ compiler and runtime
+- **[Radical](https://github.com/xob0t/radical)** by **xob0t** — Vita support for dn2cpp. Special thanks to xob0t, whose work helped make this port run so much faster!
+- **[Zig](https://ziglang.org)** — C++ compiler used by the PC tool
+- **[OpenAL Soft](https://github.com/kcat/openal-soft)** — Audio playback
+- **[psp2-tooling](https://github.com/Grarak/psp2-tooling)** — Vita development and debugging tools
+- **The PS Vita homebrew community** — Testing, feedback, suggestions and continued support
+
 ---
+
 # Licenses
+
 This project uses several third-party open-source libraries.
+
 The licenses are in `licenses.txt`, inside both the app and the PC tool ZIP.
+
 To use your own build of a library such as vitaGL, vitaShaRK or OpenAL Soft, replace its `.a` file in the PC tool's `files/tools/lib` folder and run the tool again.
+
 All rights to Salt and Sacrifice, its artwork, characters, music and original game content belong to their respective owners.
+
 ---
+
 **Thank you for supporting the PS Vita homebrew community and helping keep the Vita alive!**
+
 ## AI disclosure
+
 This port was made with the help of AI coding assistants. They wrote much of the port's code and helped with debugging and performance. I directed the project and tested it on a real PS Vita.
